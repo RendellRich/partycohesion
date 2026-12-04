@@ -1,0 +1,16 @@
+Member spotlight: Bryan Steil (R-WI), House.
+In the current Congress (votes through Nov 20, 2026), Bryan Steil voted with the Republican majority on 469 of 475 party-line votes (98.7%). The House Republican average is 97.1%.
+
+Votes apart from most House Republicans (6 in all) included:
+- An amendment to H.R. 8800, National Defense Authorization Act for Fiscal Year 2027 (Jul 21, 2026): voted Yea; most Republicans voted Nay.
+  From the vote record: Amendment strikes section 518, relating to the pilot program on modernization of drug testing using voice-based risk assessment technology to identify servicemembers for drug... (amendment by Rep. Boebert)
+- An amendment to H.R. 8595, National Security, Department of State, and Related Programs Appropriations Act, 2027 (Jul 15, 2026): voted Nay; most Republicans voted Yea.
+  From the vote record: Prohibit any funds from being made available to the United Nations (amendment by Rep. Roy)
+- An amendment to H.R. 4553, Energy and Water Development and Related Agencies Appropriations Act, 2026 (Sep 4, 2025): voted Nay; most Republicans voted Yea.
+  From the vote record: Amendment sought to reduce the account for the Great Lakes Authority by $2,063,381 and apply the savings to the Spending Reduction Account by a similar amount (amendment by Rep. Perry)
+
+Missed 0.7% of roll calls this Congress. Roll call records don't give reasons for absences.
+
+Full voting record: https://partycohesion.streamlit.app/Member_Explorer?member=S001213
+Look up how your own members vote: https://partycohesion.streamlit.app
+Members are featured in a fixed random rotation, not chosen by hand. Data: Voteview, Congressional Record.
