@@ -254,3 +254,38 @@
   post_on: 2026-12-09
   time: "11:45"
   expires_after_days: 1
+
+- id: spotlight-119-C001096
+  card: member/C001096
+  post_on: 2026-12-10
+  time: "20:25"
+  expires_after_days: 1
+
+- id: spotlight-119-M001217
+  card: member/M001217
+  post_on: 2026-12-12
+  time: "18:10"
+  expires_after_days: 1
+
+- id: spotlight-119-T000278
+  card: member/T000278
+  post_on: 2026-12-14
+  time: "16:50"
+  expires_after_days: 1
+
+- id: floor-remarks-2026-12-15
+  card: floor-remarks
+  post_on: 2026-12-15
+  time: "12:05"
+
+- id: spotlight-119-C001068
+  card: member/C001068
+  post_on: 2026-12-16
+  time: "19:35"
+  expires_after_days: 1
+
+- id: spotlight-119-S001213
+  card: member/S001213
+  post_on: 2026-12-18
+  time: "16:50"
+  expires_after_days: 1

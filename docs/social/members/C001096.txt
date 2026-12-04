@@ -1,0 +1,15 @@
+Member spotlight: Kevin Cramer (R-ND), Senate.
+In the current Congress (votes through Nov 20, 2026), Kevin Cramer voted with the Republican majority on 830 of 834 party-line votes (99.5%). The Senate Republican average is 98.6%.
+
+Votes apart from most Senate Republicans (4 in all) included:
+- An amendment to S. 4668, A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition... (Sep 28, 2026): voted Yea; most Republicans voted Nay.
+  From the vote record: To limit price increases for college athletics tickets
+- Tabling H.R. 7148, Consolidated Appropriations Act, 2026 (Jan 30, 2026): voted Yea; most Republicans voted Nay.
+  From the vote record: To eliminate funding for the United States African Development Foundation
+- Taking up S.Con.Res. 22, A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2026 and setting forth... (Sep 16, 2025): voted Nay; most Republicans voted Yea.
+
+Missed 3.4% of roll calls this Congress. Roll call records don't give reasons for absences.
+
+Full voting record: https://partycohesion.streamlit.app/Member_Explorer?member=C001096
+Look up how your own members vote: https://partycohesion.streamlit.app
+Members are featured in a fixed random rotation, not chosen by hand. Data: Voteview, Congressional Record.
