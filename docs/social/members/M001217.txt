@@ -1,0 +1,13 @@
+Member spotlight: Jared Moskowitz (D-FL), House.
+In the current Congress (votes through Dec 9, 2026), Jared Moskowitz voted with the Democratic majority on 413 of 470 party-line votes (87.9%). The House Democratic average is 96.2%.
+
+Votes apart from most House Democrats (57 in all) included:
+- Passing H.R. 11236, Banning Congressional, Presidential and Judicial Stock Trading Act (Dec 9, 2026): voted Yea; most Democrats voted Nay.
+- Passing H.R. 11235, Stop Insider Trading Act (Dec 9, 2026): voted Yea; most Democrats voted Nay.
+- Passing H.R. 3495, Direct Seller and Real Estate Agent Harmonization Act (Dec 3, 2026): voted Yea; most Democrats voted Nay.
+
+Missed 3.0% of roll calls this Congress. Roll call records don't give reasons for absences.
+
+Full voting record: https://partycohesion.streamlit.app/Member_Explorer?member=M001217
+Look up how your own members vote: https://partycohesion.streamlit.app
+Members are featured in a fixed random rotation, not chosen by hand. Data: Voteview, Congressional Record.

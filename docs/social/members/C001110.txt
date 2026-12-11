@@ -1,0 +1,14 @@
+Member spotlight: Jose Correa (D-CA), House.
+In the current Congress (votes through Dec 9, 2026), Jose Correa voted with the Democratic majority on 416 of 449 party-line votes (92.7%). The House Democratic average is 96.2%.
+
+Votes apart from most House Democrats (33 in all) included:
+- Passing H.R. 2189, Law-Enforcement Innovate to De-Escalate Act (Feb 12, 2026): voted Yea; most Democrats voted Nay.
+  In their own words: https://www.govinfo.gov/content/pkg/CREC-2026-02-12/html/CREC-2026-02-12-pt1-PgH2190-5.htm
+- Passing H.R. 8884, Removing Barriers to Work for Disabled Americans Act (Jul 23, 2026): voted Yea; most Democrats voted Nay.
+- Passing H.R. 6955, Main Street Act (Jul 21, 2026): voted Yea; most Democrats voted Nay.
+
+Missed 9.2% of roll calls this Congress. Roll call records don't give reasons for absences.
+
+Full voting record: https://partycohesion.streamlit.app/Member_Explorer?member=C001110
+Look up how your own members vote: https://partycohesion.streamlit.app
+Members are featured in a fixed random rotation, not chosen by hand. Data: Voteview, Congressional Record.
