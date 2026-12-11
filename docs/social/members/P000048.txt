@@ -1,0 +1,16 @@
+Member spotlight: August Pfluger (R-TX), House.
+In the current Congress (votes through Dec 9, 2026), August Pfluger voted with the Republican majority on 481 of 486 party-line votes (99.0%). The House Republican average is 97.1%.
+
+Votes apart from most House Republicans (5 in all) included:
+- An amendment to H.R. 8595, National Security, Department of State, and Related Programs Appropriations Act, 2027 (Jul 15, 2026): voted Nay; most Republicans voted Yea.
+  From the vote record: Prohibit any funds from being made available to the United Nations (amendment by Rep. Roy)
+- An amendment to H.R. 7567, Farm, Food, and National Security Act (Apr 30, 2026): voted Nay; most Republicans voted Yea.
+  From the vote record: Amendment sought to modify the Renewable Fuel Standard's definition of "renewable biomass" (amendment by Rep. Bentz)
+- An amendment to H.R. 7006, Financial Services and General Government and National Security, Department of State, and Related Programs Appropriations Act, 2026 (Jan 14, 2026): voted Nay; most Republicans voted Yea.
+  From the vote record: Amendment sought to eliminate funding for the National Endowment for Democracy (amendment by Rep. Crane)
+
+Missed 1.3% of roll calls this Congress. Roll call records don't give reasons for absences.
+
+Full voting record: https://partycohesion.streamlit.app/Member_Explorer?member=P000048
+Look up how your own members vote: https://partycohesion.streamlit.app
+Members are featured in a fixed random rotation, not chosen by hand. Data: Voteview, Congressional Record.

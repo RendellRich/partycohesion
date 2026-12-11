@@ -1,0 +1,14 @@
+Member spotlight: Katie Britt (R-AL), Senate.
+In the current Congress (votes through Dec 9, 2026), Katie Britt voted with the Republican majority on 854 of 856 party-line votes (99.8%). The Senate Republican average is 98.6%.
+
+Votes apart from most Senate Republicans (2 in all) included:
+- An amendment to S. 4668, A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition... (Sep 28, 2026): voted Yea; most Republicans voted Nay.
+  From the vote record: To establish certain standards with respect to coaches of varsity sports teams
+- Tabling H.R. 7148, Consolidated Appropriations Act, 2026 (Jan 30, 2026): voted Yea; most Republicans voted Nay.
+  From the vote record: To strike all earmarks
+
+Missed 3.0% of roll calls this Congress. Roll call records don't give reasons for absences.
+
+Full voting record: https://partycohesion.streamlit.app/Member_Explorer?member=B001319
+Look up how your own members vote: https://partycohesion.streamlit.app
+Members are featured in a fixed random rotation, not chosen by hand. Data: Voteview, Congressional Record.

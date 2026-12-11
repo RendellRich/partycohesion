@@ -1,0 +1,12 @@
+Member spotlight: Tommy Tuberville (R-AL), Senate.
+In the current Congress (votes through Dec 9, 2026), Tommy Tuberville voted with the Republican majority on 813 of 815 party-line votes (99.8%). The Senate Republican average is 98.6%.
+
+Votes apart from most Senate Republicans (2 in all) included:
+- Taking up S. 1318, Fallen Servicemembers Religious Heritage Restoration Act (Jun 5, 2026): voted Nay; most Republicans voted Yea.
+- Cloture on taking up H.R. 7148, Consolidated Appropriations Act, 2026 (Jan 29, 2026): voted Nay; most Republicans voted Yea.
+
+Missed 7.6% of roll calls this Congress. Roll call records don't give reasons for absences.
+
+Full voting record: https://partycohesion.streamlit.app/Member_Explorer?member=T000278
+Look up how your own members vote: https://partycohesion.streamlit.app
+Members are featured in a fixed random rotation, not chosen by hand. Data: Voteview, Congressional Record.

@@ -254,3 +254,67 @@
   post_on: 2026-12-09
   time: "11:45"
   expires_after_days: 1
+
+- id: spotlight-119-C001096
+  card: member/C001096
+  post_on: 2026-12-12
+  time: "07:40"
+  expires_after_days: 1
+
+- id: spotlight-119-M001217
+  card: member/M001217
+  post_on: 2026-12-13
+  time: "12:30"
+  expires_after_days: 1
+
+- id: floor-remarks-2026-12-14
+  card: floor-remarks
+  post_on: 2026-12-14
+  time: "18:40"
+
+- id: spotlight-119-T000278
+  card: member/T000278
+  post_on: 2026-12-15
+  time: "19:35"
+  expires_after_days: 1
+
+- id: spotlight-119-C001068
+  card: member/C001068
+  post_on: 2026-12-17
+  time: "07:40"
+  expires_after_days: 1
+
+- id: spotlight-119-S001213
+  card: member/S001213
+  post_on: 2026-12-19
+  time: "08:50"
+  expires_after_days: 1
+
+- id: spotlight-119-C001110
+  card: member/C001110
+  post_on: 2026-12-20
+  time: "12:30"
+  expires_after_days: 1
+
+- id: spotlight-119-B001319
+  card: member/B001319
+  post_on: 2026-12-21
+  time: "08:50"
+  expires_after_days: 1
+
+- id: spotlight-119-M001163
+  card: member/M001163
+  post_on: 2026-12-23
+  time: "11:45"
+  expires_after_days: 1
+
+- id: partycohesion-2026-12-24
+  card: partycohesion
+  post_on: 2026-12-24
+  time: "18:40"
+
+- id: spotlight-119-P000048
+  card: member/P000048
+  post_on: 2026-12-25
+  time: "12:30"
+  expires_after_days: 1
