@@ -1,0 +1,14 @@
+Member spotlight: Bryan Steil (R-WI), House.
+In the current Congress (votes through Dec 16, 2026), Bryan Steil voted with the Republican majority on 495 of 503 party-line votes (98.4%). The House Republican average is 97.0%.
+
+Votes apart from most House Republicans (8 in all) included:
+- Passing H.R. 11115, Fuel Freedom Act (Dec 16, 2026): voted Nay; most Republicans voted Yea.
+- Passing S. 4668, Protect College Sports Act (Dec 15, 2026): voted Nay; most Republicans voted Yea.
+- An amendment to H.R. 8800, National Defense Authorization Act for Fiscal Year 2027 (Jul 21, 2026): voted Yea; most Republicans voted Nay.
+  From the vote record: Amendment strikes section 518, relating to the pilot program on modernization of drug testing using voice-based risk assessment technology to identify servicemembers for drug... (amendment by Rep. Boebert)
+
+Missed 0.7% of roll calls this Congress. Roll call records don't give reasons for absences.
+
+Full voting record: https://partycohesion.streamlit.app/Member_Explorer?member=S001213
+Look up how your own members vote: https://partycohesion.streamlit.app
+Members are featured in a fixed random rotation, not chosen by hand. Data: Voteview, Congressional Record.
