@@ -18960,84 +18960,6 @@ congress,chamber,rollnumber,icpsr,name,party,state_abbrev,vote,party_position
 119,House,413,29339.0,"Bishop, Sanford Dixon, Jr.",Democrat,GA,Yea,Nay
 119,House,413,31102.0,"Massie, Thomas",Republican,KY,Nay,Yea
 119,House,413,39301.0,"Clyburn, James Enos",Democrat,SC,Yea,Nay
-119,House,432,14863.0,"Smith, Christopher Henry",Republican,NJ,Yea,Nay
-119,House,432,20356.0,"Carter, John R.",Republican,TX,Yea,Nay
-119,House,432,20530.0,"McCaul, Michael T.",Republican,TX,Yea,Nay
-119,House,432,20709.0,"Buchanan, Vernon G.",Republican,FL,Yea,Nay
-119,House,432,21108.0,"Womack, Steve",Republican,AR,Yea,Nay
-119,House,432,21307.0,"Valadao, David G.",Republican,CA,Yea,Nay
-119,House,432,21333.0,"Barr, Garland H. (Andy), Iv",Republican,KY,Yea,Nay
-119,House,432,21337.0,"Wagner, Ann",Republican,MO,Yea,Nay
-119,House,432,21353.0,"Joyce, David",Republican,OH,Yea,Nay
-119,House,432,21364.0,"Williams, Roger",Republican,TX,Yea,Nay
-119,House,432,21500.0,"Palmer, Gary James",Republican,AL,Yea,Nay
-119,House,432,21503.0,"Hill, French",Republican,AR,Yea,Nay
-119,House,432,21513.0,"Carter, Buddy",Republican,GA,Yea,Nay
-119,House,432,21519.0,"Bost, Mike",Republican,IL,Yea,Nay
-119,House,432,21551.0,"Babin, Brian",Republican,TX,Yea,Nay
-119,House,432,21565.0,"Comer, James",Republican,KY,Yea,Nay
-119,House,432,21700.0,"Arrington, Jodey Cook",Republican,TX,Yea,Nay
-119,House,432,21704.0,"Bergman, John",Republican,MI,Yea,Nay
-119,House,432,21718.0,"Fitzpatrick, Brian K.",Republican,PA,Yea,Nay
-119,House,432,21744.0,"Rutherford, John Henry",Republican,FL,Yea,Nay
-119,House,432,21745.0,"Smucker, Lloyd K.",Republican,PA,Yea,Nay
-119,House,432,21750.0,"Estes, Ron",Republican,KS,Yea,Nay
-119,House,432,21753.0,"Norman, Ralph",Republican,SC,Yea,Nay
-119,House,432,21905.0,"Burchett, Timothy",Republican,TN,Yea,Nay
-119,House,432,21919.0,"Fletcher, Elizabeth",Democrat,TX,Nay,Yea
-119,House,432,21925.0,"Gooden, Lance",Republican,TX,Yea,Nay
-119,House,432,21945.0,"Meuser, Dan",Republican,PA,Yea,Nay
-119,House,432,21961.0,"Roy, Charles",Republican,TX,Yea,Nay
-119,House,432,21969.0,"Stauber, Peter",Republican,MN,Yea,Nay
-119,House,432,21974.0,"Timmons, William",Republican,SC,Yea,Nay
-119,House,432,21989.0,"Tiffany, Thomas P.",Republican,WI,Yea,Nay
-119,House,432,22111.0,"Donalds, Byron",Republican,FL,Yea,Nay
-119,House,432,22112.0,"Fallon, Pat",Republican,TX,Yea,Nay
-119,House,432,22117.0,"Garbarino, Andrew R.",Republican,NY,Yea,Nay
-119,House,432,22124.0,"Hinson, Ashley",Republican,IA,Yea,Nay
-119,House,432,22129.0,"Kim, Young",Republican,CA,Yea,Nay
-119,House,432,22133.0,"Malliotakis, Nicole",Republican,NY,Yea,Nay
-119,House,432,22140.0,"Moore, Barry",Republican,AL,Yea,Nay
-119,House,432,22143.0,"Nehls, Troy E.",Republican,TX,Yea,Nay
-119,House,432,22146.0,"Owens, Burgess",Republican,UT,Yea,Nay
-119,House,432,22150.0,"Salazar, Maria Elvira",Republican,FL,Yea,Nay
-119,House,432,22151.0,"Spartz, Victoria",Republican,IN,Yea,Nay
-119,House,432,22155.0,"Van Duyne, Beth",Republican,TX,Yea,Nay
-119,House,432,22160.0,"Ellzey, Jake",Republican,TX,Yea,Nay
-119,House,432,22302.0,"Bean, Aaron",Republican,FL,Yea,Nay
-119,House,432,22305.0,"Burlison, Eric",Republican,MO,Yea,Nay
-119,House,432,22309.0,"Ciscomani, Juan",Republican,AZ,Yea,Nay
-119,House,432,22315.0,"De La Cruz, Monica",Republican,TX,Yea,Nay
-119,House,432,22322.0,"Fry, Russell",Republican,SC,Yea,Nay
-119,House,432,22325.0,"Hageman, Harriet",Republican,WY,Yea,Nay
-119,House,432,22337.0,"Lalota, Nicholas",Republican,NY,Yea,Nay
-119,House,432,22339.0,"Langworthy, Nick",Republican,NY,Yea,Nay
-119,House,432,22340.0,"Lawler, Michael",Republican,NY,Yea,Nay
-119,House,432,22341.0,"Lee, Laurel",Republican,FL,Yea,Nay
-119,House,432,22343.0,"Luna, Anna",Republican,FL,Yea,Nay
-119,House,432,22346.0,"McCormick, Rich",Republican,GA,Yea,Nay
-119,House,432,22352.0,"Moran, Nathaniel",Republican,TX,Yea,Nay
-119,House,432,22356.0,"Nunn, Zach",Republican,IA,Yea,Nay
-119,House,432,22364.0,"Self, Keith",Republican,TX,Yea,Nay
-119,House,432,22379.0,"Rulli, Michael A.",Republican,OH,Yea,Nay
-119,House,432,22383.0,"Wied, Tony",Republican,WI,Yea,Nay
-119,House,432,22501.0,"Barrett, Tom",Republican,MI,Yea,Nay
-119,House,432,22503.0,"Begich, Nicholas J., Iii",Republican,AK,Yea,Nay
-119,House,432,22506.0,"Bresnahan, Robert P., Jr.",Republican,PA,Yea,Nay
-119,House,432,22513.0,"Evans, Gabe",Republican,CO,Yea,Nay
-119,House,432,22517.0,"Gill, Brandon",Republican,TX,Yea,Nay
-119,House,432,22522.0,"Hamadeh, Abraham J.",Republican,AZ,Yea,Nay
-119,House,432,22525.0,"Harris, Mark",Republican,NC,Yea,Nay
-119,House,432,22527.0,"Jack, Brian",Republican,GA,Yea,Nay
-119,House,432,22530.0,"Knott, Brad",Republican,NC,Yea,Nay
-119,House,432,22533.0,"Mackenzie, Ryan",Republican,PA,Yea,Nay
-119,House,432,22546.0,"Onder, Robert F., Jr.",Republican,MO,Yea,Nay
-119,House,432,22551.0,"Schmidt, Derek",Republican,KS,Yea,Nay
-119,House,432,22566.0,"Van Epps, Matt",Republican,TN,Yea,Nay
-119,House,432,29759.0,"Sessions, Pete",Republican,TX,Yea,Nay
-119,House,432,29910.0,"Simpson, Michael K.",Republican,ID,Yea,Nay
-119,House,432,31102.0,"Massie, Thomas",Republican,KY,Yea,Nay
-119,House,432,91980.0,"Van Drew, Jefferson",Republican,NJ,Yea,Nay
 119,House,447,20533.0,"Cuellar, Henry",Democrat,TX,Yea,Nay
 119,House,447,21923.0,"Golden, Jared",Democrat,ME,Yea,Nay
 119,House,447,22314.0,"Davis, Don",Democrat,NC,Yea,Nay
@@ -19665,6 +19587,106 @@ congress,chamber,rollnumber,icpsr,name,party,state_abbrev,vote,party_position
 119,House,706,29504.0,"Lofgren, Zoe",Democrat,CA,Yea,Nay
 119,House,706,31101.0,"Delbene, Suzan K.",Democrat,WA,Yea,Nay
 119,House,706,39301.0,"Clyburn, James Enos",Democrat,SC,Yea,Nay
+119,House,731,14854.0,"Rogers, Harold Dallas (Hal)",Republican,KY,Nay,Yea
+119,House,731,14863.0,"Smith, Christopher Henry",Republican,NJ,Nay,Yea
+119,House,731,20107.0,"Issa, Darrell",Republican,CA,Nay,Yea
+119,House,731,20124.0,"Graves, Samuel",Republican,MO,Nay,Yea
+119,House,731,20301.0,"Rogers, Mike Dennis",Republican,AL,Nay,Yea
+119,House,731,20316.0,"Diaz-Balart, Mario",Republican,FL,Nay,Yea
+119,House,731,20342.0,"Turner, Michael R.",Republican,OH,Nay,Yea
+119,House,731,20521.0,"Foxx, Virginia Ann",Republican,NC,Nay,Yea
+119,House,731,20709.0,"Buchanan, Vernon G.",Republican,FL,Nay,Yea
+119,House,731,20725.0,"Walberg, Tim",Republican,MI,Nay,Yea
+119,House,731,20729.0,"Smith, Adrian",Republican,NE,Nay,Yea
+119,House,731,20755.0,"Latta, Robert E.",Republican,OH,Nay,Yea
+119,House,731,20916.0,"Guthrie, Brett",Republican,KY,Nay,Yea
+119,House,731,20946.0,"Thompson, Glenn",Republican,PA,Nay,Yea
+119,House,731,21106.0,"Crawford, Rick",Republican,AR,Nay,Yea
+119,House,731,21116.0,"Webster, Daniel A.",Republican,FL,Nay,Yea
+119,House,731,21123.0,"Scott, Austin",Republican,GA,Nay,Yea
+119,House,731,21142.0,"Huizenga, Bill",Republican,MI,Nay,Yea
+119,House,731,21167.0,"Kelly, Mike",Republican,PA,Nay,Yea
+119,House,731,21178.0,"Fleischmann, Chuck",Republican,TN,Nay,Yea
+119,House,731,21179.0,"Desjarlais, Scott",Republican,TN,Nay,Yea
+119,House,731,21196.0,"Amodei, Mark E.",Republican,NV,Nay,Yea
+119,House,731,21333.0,"Barr, Garland H. (Andy), Iv",Republican,KY,Nay,Yea
+119,House,731,21337.0,"Wagner, Ann",Republican,MO,Nay,Yea
+119,House,731,21353.0,"Joyce, David",Republican,OH,Nay,Yea
+119,House,731,21373.0,"Smith, Jason",Republican,MO,Nay,Yea
+119,House,731,21516.0,"Allen, Rick W.",Republican,GA,Nay,Yea
+119,House,731,21519.0,"Bost, Mike",Republican,IL,Nay,Yea
+119,House,731,21526.0,"Moolenaar, John",Republican,MI,Nay,Yea
+119,House,731,21531.0,"Emmer, Thomas Earl, Ii",Republican,MN,Nay,Yea
+119,House,731,21541.0,"Stefanik, Elise M.",Republican,NY,Nay,Yea
+119,House,731,21544.0,"Rouzer, David",Republican,NC,Nay,Yea
+119,House,731,21556.0,"Newhouse, Daniel Milton",Republican,WA,Nay,Yea
+119,House,731,21559.0,"Grothman, Glenn",Republican,WI,Nay,Yea
+119,House,731,21561.0,"Kelly, Trent",Republican,MS,Nay,Yea
+119,House,731,21562.0,"Lahood, Darin",Republican,IL,Nay,Yea
+119,House,731,21563.0,"Westerman, Bruce",Republican,AR,Nay,Yea
+119,House,731,21564.0,"Davidson, Warren",Republican,OH,Nay,Yea
+119,House,731,21565.0,"Comer, James",Republican,KY,Nay,Yea
+119,House,731,21701.0,"Bacon, Donald J.",Republican,NE,Nay,Yea
+119,House,731,21704.0,"Bergman, John",Republican,MI,Nay,Yea
+119,House,731,21718.0,"Fitzpatrick, Brian K.",Republican,PA,Nay,Yea
+119,House,731,21722.0,"Gonzalez, Vicente, Jr.",Democrat,TX,Yea,Nay
+119,House,731,21731.0,"Kustoff, David",Republican,TN,Nay,Yea
+119,House,731,21749.0,"Tenney, Claudia",Republican,NY,Nay,Yea
+119,House,731,21750.0,"Estes, Ron",Republican,KS,Nay,Yea
+119,House,731,21759.0,"Balderson, Troy",Republican,OH,Nay,Yea
+119,House,731,21903.0,"Baird, James",Republican,IN,Nay,Yea
+119,House,731,21923.0,"Golden, Jared",Democrat,ME,Yea,Nay
+119,House,731,21935.0,"Johnson, Dustin (Dusty)",Republican,SD,Nay,Yea
+119,House,731,21945.0,"Meuser, Dan",Republican,PA,Nay,Yea
+119,House,731,21946.0,"Miller, Carol",Republican,WV,Nay,Yea
+119,House,731,21959.0,"Rose, John",Republican,TN,Nay,Yea
+119,House,731,21969.0,"Stauber, Peter",Republican,MN,Nay,Yea
+119,House,731,21970.0,"Steil, Bryan",Republican,WI,Nay,Yea
+119,House,731,22101.0,"Bentz, Cliff",Republican,OR,Nay,Yea
+119,House,731,22113.0,"Feenstra, Randy",Republican,IA,Nay,Yea
+119,House,731,22114.0,"Fischbach, Michelle",Republican,MN,Nay,Yea
+119,House,731,22115.0,"Fitzgerald, Scott",Republican,WI,Nay,Yea
+119,House,731,22117.0,"Garbarino, Andrew R.",Republican,NY,Nay,Yea
+119,House,731,22118.0,"Gimenez, Carlos A.",Republican,FL,Nay,Yea
+119,House,731,22124.0,"Hinson, Ashley",Republican,IA,Nay,Yea
+119,House,731,22133.0,"Malliotakis, Nicole",Republican,NY,Nay,Yea
+119,House,731,22134.0,"Mann, Tracey",Republican,KS,Nay,Yea
+119,House,731,22136.0,"McClain, Lisa C.",Republican,MI,Nay,Yea
+119,House,731,22138.0,"Miller, Mary E.",Republican,IL,Nay,Yea
+119,House,731,22139.0,"Miller-Meeks, Mariannette",Republican,IA,Nay,Yea
+119,House,731,22150.0,"Salazar, Maria Elvira",Republican,FL,Nay,Yea
+119,House,731,22162.0,"Carey, Mike",Republican,OH,Nay,Yea
+119,House,731,22166.0,"Flood, Mike",Republican,NE,Nay,Yea
+119,House,731,22167.0,"Finstad, Brad",Republican,MN,Nay,Yea
+119,House,731,22171.0,"Yakym, Rudy, Iii",Republican,IN,Nay,Yea
+119,House,731,22300.0,"Alford, Mark",Republican,MO,Nay,Yea
+119,House,731,22309.0,"Ciscomani, Juan",Republican,AZ,Nay,Yea
+119,House,731,22319.0,"Ezell, Mike",Republican,MS,Nay,Yea
+119,House,731,22326.0,"Houchin, Erin",Republican,IN,Nay,Yea
+119,House,731,22332.0,"James, John",Republican,MI,Nay,Yea
+119,House,731,22337.0,"Lalota, Nicholas",Republican,NY,Nay,Yea
+119,House,731,22339.0,"Langworthy, Nick",Republican,NY,Nay,Yea
+119,House,731,22340.0,"Lawler, Michael",Republican,NY,Nay,Yea
+119,House,731,22346.0,"McCormick, Rich",Republican,GA,Nay,Yea
+119,House,731,22356.0,"Nunn, Zach",Republican,IA,Nay,Yea
+119,House,731,22358.0,"Perez, Marie Gluesenkamp",Democrat,WA,Yea,Nay
+119,House,731,22366.0,"Strong, Dale",Republican,AL,Nay,Yea
+119,House,731,22370.0,"Van Orden, Derrick",Republican,WI,Nay,Yea
+119,House,731,22383.0,"Wied, Tony",Republican,WI,Nay,Yea
+119,House,731,22501.0,"Barrett, Tom",Republican,MI,Nay,Yea
+119,House,731,22513.0,"Evans, Gabe",Republican,CO,Nay,Yea
+119,House,731,22514.0,"Fedorchak, Julie",Republican,ND,Nay,Yea
+119,House,731,22527.0,"Jack, Brian",Republican,GA,Nay,Yea
+119,House,731,22538.0,"McDowell, Addison P.",Republican,NC,Nay,Yea
+119,House,731,22540.0,"Messmer, Mark B.",Republican,IN,Nay,Yea
+119,House,731,22542.0,"Moore, Tim",Republican,NC,Nay,Yea
+119,House,731,22551.0,"Schmidt, Derek",Republican,KS,Nay,Yea
+119,House,731,22552.0,"Shreve, Jefferson",Republican,IN,Nay,Yea
+119,House,731,22555.0,"Taylor, David J.",Republican,OH,Nay,Yea
+119,House,731,22563.0,"Patronis, Jimmy",Republican,FL,Nay,Yea
+119,House,731,22566.0,"Van Epps, Matt",Republican,TN,Nay,Yea
+119,House,731,29393.0,"Lucas, Frank D.",Republican,OK,Nay,Yea
+119,House,731,29701.0,"Aderholt, Robert",Republican,AL,Nay,Yea
 119,Senate,7,20923.0,"Peters, Gary C.",Democrat,MI,Yea,Nay
 119,Senate,7,21502.0,"Gallego, Ruben",Democrat,AZ,Yea,Nay
 119,Senate,7,21743.0,"Rosen, Jacklyn Sheryl",Democrat,NV,Yea,Nay

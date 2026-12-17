@@ -59,7 +59,7 @@ B000740,Stephanie I. Bice,2021,2027,True,https://bice.house.gov,,202-225-2132,24
 B000755,Kevin Brady,1997,2023,False,,,,,,https://unitedstates.github.io/images/congress/225x275/B000755.jpg
 B000825,Lauren Boebert,2021,2027,True,https://boebert.house.gov,,202-225-4761,1713 Longworth House Office Building,House Committee on Natural Resources; House Committee on Oversight and Government Reform,https://unitedstates.github.io/images/congress/225x275/B000825.jpg
 B000911,Corrine Brown,1993,2017,False,,,,,,https://unitedstates.github.io/images/congress/225x275/B000911.jpg
-B000944,Sherrod Brown,1993,2025,False,,,,,,https://unitedstates.github.io/images/congress/225x275/B000944.jpg
+B000944,Sherrod Brown,1993,2029,True,,,,,,https://unitedstates.github.io/images/congress/225x275/B000944.jpg
 B000953,Samuel Brownback,1995,2011,False,,,,,,https://unitedstates.github.io/images/congress/225x275/B000953.jpg
 B001066,Jim Bunning,1987,2011,False,,,,,,https://unitedstates.github.io/images/congress/225x275/B001066.jpg
 B001135,Richard Burr,1995,2023,False,,,,,,https://unitedstates.github.io/images/congress/225x275/B001135.jpg
@@ -211,7 +211,7 @@ C001060,Russ Carnahan,2005,2013,False,,,,,,https://unitedstates.github.io/images
 C001061,Emanuel Cleaver,2005,2027,True,https://cleaver.house.gov,,202-225-4535,2217 Rayburn House Office Building,House Committee on Financial Services,https://unitedstates.github.io/images/congress/225x275/C001061.jpg
 C001062,K. Michael Conaway,2005,2021,False,,,,,,https://unitedstates.github.io/images/congress/225x275/C001062.jpg
 C001063,Henry Cuellar,2005,2027,True,https://cuellar.house.gov,,202-225-1640,2308 Rayburn House Office Building,House Committee on Appropriations,https://unitedstates.github.io/images/congress/225x275/C001063.jpg
-C001064,John Campbell,2005,2015,False,,,,,,
+C001064,John Campbell,2005,2015,False,,,,,,https://unitedstates.github.io/images/congress/225x275/C001064.jpg
 C001065,Christopher Carney,2007,2011,False,,,,,,https://unitedstates.github.io/images/congress/225x275/C001065.jpg
 C001066,Kathy Castor,2007,2027,True,https://castor.house.gov,,202-225-3376,2188 Rayburn House Office Building,House Committee on Energy and Commerce; House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party,https://unitedstates.github.io/images/congress/225x275/C001066.jpg
 C001067,Yvette D. Clarke,2007,2027,True,https://clarke.house.gov,,202-225-6231,2058 Rayburn House Office Building,House Committee on Energy and Commerce,https://unitedstates.github.io/images/congress/225x275/C001067.jpg
@@ -596,7 +596,7 @@ H001100,Jeff Hurd,2025,2027,True,https://hurd.house.gov,,202-225-4676,1641 Longw
 H001101,Pat Harrigan,2025,2027,True,https://harrigan.house.gov,,202-225-2576,1233 Longworth House Office Building,"House Committee on Armed Services; House Committee on Science, Space, and Technology",https://unitedstates.github.io/images/congress/225x275/H001101.jpg
 H001102,Mark Harris,2025,2027,True,https://markharris.house.gov,,202-225-1976,126 Cannon House Office Building,House Committee on Agriculture; House Committee on Education and Workforce; House Committee on the Judiciary,https://unitedstates.github.io/images/congress/225x275/H001102.jpg
 H001103,Pablo José Hernández,2025,2027,True,https://hernandez.house.gov,,202-225-2615,1419 Longworth House Office Building,House Committee on Homeland Security; House Committee on Natural Resources,https://unitedstates.github.io/images/congress/225x275/H001103.jpg
-H001104,Jon Husted,2025,2026,True,https://www.husted.senate.gov,https://www.husted.senate.gov/contact/,202-224-3353,304 Russell Senate Office Building,"Senate Committee on Appropriations; Senate Committee on Environment and Public Works; Senate Committee on Health, Education, Labor, and Pensions; Senate Committee on Small Business and Entrepreneurship; Senate Special Committee on Aging",
+H001104,Jon Husted,2025,2026,False,,,,,,
 I000023,Bob Inglis,1993,2011,False,,,,,,https://unitedstates.github.io/images/congress/225x275/I000023.jpg
 I000024,James M. Inhofe,1987,2023,False,,,,,,https://unitedstates.github.io/images/congress/225x275/I000024.jpg
 I000025,Daniel K. Inouye,1959,2012,False,,,,,,https://unitedstates.github.io/images/congress/225x275/I000025.jpg
@@ -1246,6 +1246,7 @@ T000488,Shri Thanedar,2023,2027,True,https://thanedar.house.gov,,202-225-5802,15
 T000489,Sylvester Turner,2025,2025,False,,,,,,
 T000490,David J. Taylor,2025,2027,True,https://taylor.house.gov,,202-225-3164,325 Cannon House Office Building,House Committee on Agriculture; House Committee on Transportation and Infrastructure,https://unitedstates.github.io/images/congress/225x275/T000490.jpg
 T000491,Derek Tran,2025,2027,True,https://tran.house.gov,,202-225-2415,1127 Longworth House Office Building,House Committee on Armed Services; House Committee on Small Business,https://unitedstates.github.io/images/congress/225x275/T000491.jpg
+T000493,Mark Tedford,2026,2027,True,,,202-225-2211,171 Cannon House Office Building,,
 U000031,Fred Upton,1987,2023,False,,,,,,https://unitedstates.github.io/images/congress/225x275/U000031.jpg
 U000038,Mark Udall,1999,2015,False,,,,,,https://unitedstates.github.io/images/congress/225x275/U000038.jpg
 U000039,Tom Udall,1999,2021,False,,,,,,https://unitedstates.github.io/images/congress/225x275/U000039.jpg
